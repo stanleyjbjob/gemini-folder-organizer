@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隱私權政策 - Gemini Folder Organizer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Google Sans', 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.8;
+            color: #202124;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e8eaed 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 48px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #e8eaed;
+        }
+        
+        .logo {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #1a73e8, #4285f4);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+        }
+        
+        .logo svg {
+            width: 36px;
+            height: 36px;
+            fill: white;
+        }
+        
+        h1 {
+            font-size: 28px;
+            color: #1a73e8;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #5f6368;
+            font-size: 14px;
+        }
+        
+        h2 {
+            font-size: 20px;
+            color: #202124;
+            margin: 32px 0 16px;
+            padding-left: 16px;
+            border-left: 4px solid #1a73e8;
+        }
+        
+        p {
+            margin-bottom: 16px;
+            color: #3c4043;
+        }
+        
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            color: #3c4043;
+        }
+        
+        .highlight-box {
+            background: #e8f0fe;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-left: 4px solid #1a73e8;
+        }
+        
+        .highlight-box.green {
+            background: #e6f4ea;
+            border-left-color: #34a853;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+            color: #174ea6;
+        }
+        
+        .highlight-box.green p {
+            color: #137333;
+        }
+        
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #e8eaed;
+            text-align: center;
+            color: #9aa0a6;
+            font-size: 13px;
+        }
+        
+        .footer a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg viewBox="0 0 24 24">
+                    <path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/>
+                </svg>
+            </div>
+            <h1>隱私權政策</h1>
+            <p class="subtitle">Gemini Folder Organizer Chrome 擴充功能</p>
+        </div>
+
+        <div class="highlight-box green">
+            <p><strong>🔒 我們重視您的隱私</strong><br>
+            此擴充功能不會收集、傳輸或分享任何個人資料。</p>
+        </div>
+
+        <h2>1. 資料收集</h2>
+        <p>Gemini Folder Organizer <strong>不會收集任何個人資料</strong>。我們不會：</p>
+        <ul>
+            <li>收集您的姓名、電子郵件或任何個人識別資訊</li>
+            <li>追蹤您的瀏覽行為</li>
+            <li>存取您與 Gemini 的對話內容</li>
+            <li>記錄您的 IP 位址或裝置資訊</li>
+        </ul>
+
+        <h2>2. 本地儲存</h2>
+        <p>此擴充功能使用 Chrome 的 <code>chrome.storage</code> API 來儲存以下資料：</p>
+        <ul>
+            <li>您建立的資料夾名稱與顏色</li>
+            <li>對話與資料夾的對應關係</li>
+        </ul>
+        
+        <div class="highlight-box">
+            <p><strong>📍 重要說明</strong><br>
+            所有資料僅儲存在您的本地瀏覽器中，不會傳送到任何外部伺服器。</p>
+        </div>
+
+        <h2>3. 權限說明</h2>
+        <p>此擴充功能需要以下權限：</p>
+        <ul>
+            <li><strong>storage</strong>：用於在本地儲存資料夾設定</li>
+            <li><strong>gemini.google.com 存取權</strong>：用於在 Gemini 網站上注入資料夾管理介面</li>
+        </ul>
+
+        <h2>4. 資料分享</h2>
+        <p>我們<strong>不會與任何第三方分享您的資料</strong>，因為我們根本不收集任何資料。</p>
+
+        <h2>5. 資料安全</h2>
+        <p>您的資料夾設定儲存在瀏覽器的本地儲存空間中，受到瀏覽器內建的安全機制保護。若您解除安裝此擴充功能，所有相關資料將自動刪除。</p>
+
+        <h2>6. 兒童隱私</h2>
+        <p>此擴充功能不針對 13 歲以下兒童設計，也不會有意收集任何兒童的資料。</p>
+
+        <h2>7. 政策更新</h2>
+        <p>如果我們更新此隱私權政策，將會在此頁面公布更新內容。建議您定期查看此頁面以了解最新資訊。</p>
+
+        <h2>8. 聯絡方式</h2>
+        <p>如果您對此隱私權政策有任何疑問，歡迎透過 Chrome 線上應用程式商店的評論區與我們聯繫。</p>
+
+        <div class="footer">
+            <p>最後更新日期：2026 年 1 月 18 日</p>
+            <p>© 2026 Gemini Folder Organizer. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
